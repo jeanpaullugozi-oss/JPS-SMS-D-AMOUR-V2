@@ -1,0 +1,8 @@
+{
+  "name": "SMS d'amour",
+  "short_name": "SMS d'amour",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#b83268",
+  "background_color": "#fff8fb"
+}
